@@ -1,0 +1,1 @@
+{"expo":{"name":"TaskFlow","slug":"taskflow","version":"1.0.0","android":{"package":"com.taskflow.exam"},"plugins":["expo-secure-store","expo-location"]}}
