@@ -20,3 +20,7 @@ Install Node.js 20.19+ and Git. Run `npm install`, then `sh setup.sh` (on Window
 
 ## Verification before submission
 This source has not been run on Android. Verify registration, login, restart persistence, logout, protected navigation, all CRUD operations, refresh, validation, GPS permission denial and success, and APK startup. Do not claim these tests passed until performed. Follow course rules on AI assistance and actual Git history.
+
+## Updated architecture
+Screens, shared UI, authentication context, Firebase REST services and navigation are in src/. Run npm install and npx expo start --clear. Copy .env.example to .env only for a fresh installation; retain your existing .env when updating. Dashboard includes search, status filters and task counts.
+
