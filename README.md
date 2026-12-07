@@ -218,7 +218,6 @@ Users can:
 - Browse their tasks.
 - Search tasks by title.
 - Filter tasks by completion status.
-- Filter tasks by priority.
 - Create a new task.
 - Open task details.
 - Refresh the task list.
